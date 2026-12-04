@@ -34,7 +34,7 @@
   "homepage": "https://alexeverydayfinds.com/diy/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/MonsWriter/everyday-building-math.git"
+    "url": "git+https://github.com/MonsWriter/everyday-building-math.git"
   },
   "bugs": {
     "url": "https://github.com/MonsWriter/everyday-building-math/issues"
