@@ -1,0 +1,45 @@
+{
+  "name": "everyday-building-math",
+  "version": "1.0.0",
+  "description": "Zero-dependency US imperial fraction parser and everyday home, lumber, trim, wallpaper, shelf-liner, garland, and timesheet math.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    }
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "board-feet",
+    "lumber-calculator",
+    "imperial-units",
+    "fractions",
+    "wallpaper-calculator",
+    "concrete-calculator",
+    "decimal-hours",
+    "timesheet"
+  ],
+  "author": "Alex Everyday Finds",
+  "license": "MIT",
+  "homepage": "https://alexeverydayfinds.com/diy/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MonsWriter/everyday-building-math.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MonsWriter/everyday-building-math/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
